@@ -1,0 +1,4 @@
+# No external dependencies required
+# The game uses Python's built-in curses library
+#
+# Python 3.6 or higher is required
